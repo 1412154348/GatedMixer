@@ -1,0 +1,114 @@
+packaging==24.2
+triton
+timm==0.4.12
+pytest 
+chardet 
+yacs 
+termcolor
+submitit 
+tensorboardX
+fvcore
+seaborn
+einops
+mmengine
+mmsegmentation==0.30.0
+setuptools==61.0
+addict==2.4.0	
+aliyun-python-sdk-core==2.16.1	
+aliyun-python-sdk-kms==2.16.5	
+bzip2==1.0.8	
+ca-certificates==2026.10.23	
+certifi==2026.11.20	
+cffi==2.1.1	
+chardet	==7.7.0	
+charset-normalizer	==3.5.2	
+click	==8.5.1	
+cloudpickle	==3.1.3	
+colorama==	0.4.6	
+contourpy	==1.3.2	
+crcmod	==1.7	
+cryptography	==50.0.2	
+cycler	==0.12.1	
+einops	==0.8.2	
+exceptiongroup	==1.3.2	
+filelock	==3.14.0	
+fonttools==	4.65.0	
+fsspec	==2026.9.0	
+fvcore	==0.1.5.post20221221	
+idna	==3.20	
+iniconfig	==2.3.1	
+iopath	==0.1.10	
+jinja2	==3.1.6	
+jmespath	==1.1.0	
+kiwisolver==1.5.1	
+libexpat	==2.9.0	
+libffi	==3.7.0	
+liblzma	==5.8.3	
+libsqlite	==3.54.1	
+libzlib	==1.3.2	
+markdown	==3.10.3	
+markdown-it-py	==4.3.0	
+markupsafe	==3.0.4	
+matplotlib	==3.10.9	
+mdurl	==0.1.2	
+mmcls	==0.25.0	
+mmcv-full	==1.7.2	
+mmengine	==0.10.7	
+mmsegmentation	==0.30.0	
+model-index	==0.1.11	
+mpmath	==1.3.0	
+networkx	==3.4.2	
+numpy	==1.23.0	
+opencv-python	==5.1.0.95	
+opendatalab	==0.0.10	
+openmim	==0.3.9	
+openssl	==3.6.5	
+openxlab	==0.1.3	
+ordered-set	==4.1.0	
+oss2	==2.17.0	
+packaging	==24.2	
+pandas	==2.3.3	
+pillow	==12.3.0	
+pip	==26.2.1	
+platformdirs	==4.12.4	
+pluggy	==1.7.0	
+portalocker	==4.4.2	
+prettytable	==3.18.0	
+protobuf==	7.36.2	
+pycparser	==3.11	
+pycryptodome	==4.5.0	
+pygments	==2.21.0	
+pyparsing	==3.3.3	
+pytest	==9.2.0	
+python	==3.10.22	
+python-dateutil==	3.0.0	
+pytz	==2023.4	
+pywin32==	312	
+pyyaml	==6.0.4	
+regex	==2026.9.29	
+requests	==2.28.2	
+rich	==13.4.2	
+seaborn	==0.13.2	
+setuptools	==61.0.0	
+six	==1.17.0	
+submitit	==1.5.4	
+sympy	==1.14.0	
+tabulate	==0.10.0	
+tensorboardx	==2.6.5	
+termcolor	==3.3.0	
+timm	==0.4.12	
+tk	==8.6.13	
+tomli	==2.5.0	
+tqdm	==4.65.2	
+triton-windows	==3.8.0.post29	
+typing-extensions	==4.16.0	
+tzdata	==2026.6	
+ucrt	==10.0.26100.0	
+urllib3	==1.26.20	
+vc	==14.5	
+vc14-runtime	==14.51.36247	
+vcomp14	14.51.36247	
+wcwidth	==0.9.4	
+wheel==0.48.0	
+yacs==0.1.8	
+yapf==0.43.0	
